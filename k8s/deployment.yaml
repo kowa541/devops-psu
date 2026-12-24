@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: web
-          image: rekowa/devops-psu:latest
+          image: rekowa/devops-psu:95dfdbcac60f94154312f3faf5d955d92a3de20c
           imagePullPolicy: Always
           ports:
             - containerPort: 8000

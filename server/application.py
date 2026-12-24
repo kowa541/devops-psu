@@ -20,5 +20,5 @@ class TestMe():
 if __name__ == '__main__':
     Handler = http.server.SimpleHTTPRequestHandler
     with socketserver.TCPServer(("", PORT), Handler) as http:
-        print("serving at port", PORT)
+        print("DevOps CI/CD v2 serving at port", PORT)
         http.serve_forever()

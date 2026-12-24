@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: devops-psu
+  labels:
+    app: devops-psu
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: devops-psu
+  template:
+    metadata:
+      labels:
+        app: devops-psu
+    spec:
+      containers:
+        - name: web
+          image: rekowa/devops-psu:latest
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 8000
